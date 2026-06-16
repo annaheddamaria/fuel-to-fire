@@ -1,0 +1,311 @@
+*{
+    box-sizing: border-box;
+    padding:0;
+    margin:0;
+    text-decoration: none;
+    list-style: none;
+}
+
+html{
+    height:100%;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100%;
+    font-family: monospace;
+    font-size: 15px;
+    color: black;
+    display: grid;
+    position: relative;
+    padding-bottom: 6.74rem;
+    box-sizing: inherit;
+}
+
+main{
+    min-height: 100%;
+    padding-bottom: 6.74rem;
+}
+
+section{
+    display: block;
+    padding-right: 20px;
+    padding-left: 20px;
+    text-align: left;
+}
+
+
+h1{
+    font-family: monospace;
+    color: rgb(198, 216, 125);
+    text-transform: uppercase;
+    font-size: 50px;
+}
+
+h2{
+    font-family: monospace;
+    color: rgb(198, 216, 125);
+    text-transform: uppercase;
+    font-size: 40px;
+}
+
+p{
+    font-size: 15px;
+    color:rgb(140, 153, 87);
+    font-family: 'Courier New', Courier, monospace;
+    padding-top: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 0px;
+}
+
+p2{
+    text-align: left;
+    color: black;
+    font-size: 15px;
+}
+
+p3{
+    font-size: 23px;
+    color:rgb(140, 153, 87);
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.contact-sheet{
+    font-size: 30px;
+    border-radius: 30px;
+    background-color:rgb(255, 196, 229);
+    padding: 10px;
+    width: 100%;
+    height: 500px; 
+}
+
+.contact-img{
+    height: 200px;
+    width: auto;
+    border-radius: 100px;
+}
+
+.about-sheet{
+    display:grid;
+    font-size: 30px;
+    border-radius: 30px;
+    background-color:rgb(255, 196, 229);
+    padding: 10px;
+    width: 100%;
+    height: auto;
+}
+
+.about-img{
+    height: 250px;
+    width: auto;
+    border-radius: 125px;
+}
+
+.four-img-grid{
+    max-width: 100%;
+    height: auto;
+    background-size: cover;
+}
+
+.three-img-grid{
+    max-width: 100%;
+    height: auto;
+    background-size: cover;
+}
+
+/*Navbar:*/
+
+nav {
+    background-color: rgb(255, 196, 229);
+    height: 80px;
+    width: 100%;
+}
+
+label.logo{
+    color: rgb(0, 0, 0);
+    font-size: 35px;
+    line-height: 80px;
+    padding: 0 50px;
+    font-weight: bold;
+}
+
+nav ul{
+    float: right;
+    margin-right: 20px;
+}
+
+nav ul li{
+    display: inline-block;
+    line-height: 80px;
+    margin: 0 5px;
+}
+
+nav ul li a{
+    color: black;
+    font-size: 20px;
+    padding: 7px 13px;
+    border-radius: 3px;
+    text-transform: uppercase;
+}
+
+a.active,a:hover{
+    background-color: rgb(204, 255, 0);
+    transition: .5s;
+}
+
+.checkbtn{
+    font-size: 30px;
+    color: black;
+    float: right;
+    line-height: 80px;
+    margin-right: 40px;
+    cursor: pointer;
+    display: none;
+}
+
+#check{
+    display: none;
+}
+
+@media (max-width:1300px) {
+    label.logo{
+        font-size: 30px;
+        padding-left: 50px;
+    }
+    nav ul li a{
+        font-size: 16px;
+    }
+
+    h2{
+        font-size: 25px;
+    }
+}
+
+@media (max-width:1250px) {
+
+    p5{
+        font-size: 18px;
+        color:rgb(140, 153, 87);
+        font-family: 'Courier New', Courier, monospace;
+    }
+}
+
+@media (max-width:952px){
+    .checkbtn{
+        display: block;
+    }
+
+    label.logo{
+        font-size: 25px;
+        padding-left: 40px;
+    }
+
+    ul{
+       position: fixed;
+       width: 100%;
+       height: 100vh;
+       background-color: rgb(154, 203, 167);
+       top: 80px;
+       left:-100%;
+       text-align: center; 
+       transition: all .5s;
+    }
+
+    nav ul li{
+        display: block;
+        margin: 50px 0;
+        line-height: 30px;
+    }
+
+    nav ul li a{
+        font-size: 20px;
+    }
+
+    a:hover,a.active{
+        background:none;
+        background-color: rgb(204, 255, 0);
+        color: rgb(0, 0, 0);
+    }
+
+    #check:checked ~ ul{
+        left:0;
+    }
+}
+
+/*Grid view*/
+
+.row::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+[class*="col-"] {
+    float: left; 
+    padding:3px;
+    text-align:center;
+}
+
+.banner {
+    max-width: 100%;
+    min-width: 100%;
+    height: auto;
+    background-size:contain;
+}
+
+/* Desktop: */
+.col-1 {width: 8.33%;}
+.col-2 {width: 16.66%;}
+.col-3 {width: 25%;}
+.col-4 {width: 33.33%;}
+.col-5 {width: 41.66%;}
+.col-6 {width: 50%;}
+.col-7 {width: 58.33%;}
+.col-8 {width: 66.66%;}
+.col-9 {width: 75%;}
+.col-10 {width: 83.33%;}
+.col-11 {width: 91.66%;}
+.col-12 {width: 100%; padding-top: 10px; padding-bottom: 10px;}
+
+@media only screen and (max-width: 768px) {
+  /* Mobilen: */
+  [class*="col-"] {
+    width: 100%;
+  }
+
+  main{
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  p2{
+    text-align: left;
+    color: black;
+    font-size: 12px;
+    }
+
+    p3{
+    font-size: 17px;
+    color:rgb(140, 153, 87);
+    font-family: 'Courier New', Courier, monospace;
+    }
+}
+
+
+footer{
+    background-color:rgb(255, 196, 229);
+    padding: 20px;
+    text-align: center;
+    position: absolute;
+    right: 0;
+    left: 0;
+    bottom:0;
+}
+
+
+
+
+
+
+
